@@ -1,0 +1,6 @@
+interface:
+  display_name: "GPT-Style Output"
+  short_description: "结论前置、建议有据、验收具体"
+  default_prompt: "Use $gpt-style-output to answer in Chinese. Lead with the result or recommendation, give the facts that support it, and state actionable criteria when proposing next steps."
+policy:
+  allow_implicit_invocation: true
